@@ -34,7 +34,7 @@ Most of my projects start because something annoyed me enough to fix it. I kept 
 
 I don't separate "designing" from "coding" — I care about how a thing feels in the hand just as much as the backend, database, or AI automation running behind it. If a page feels sluggish on mobile, I'll strip out heavy libraries, self-host the assets, or rewrite the bottleneck from scratch until it doesn't.
 
-A lot of this gets pressure-tested in 24-hour hackathons (15+ so far), where you find out pretty fast whether an idea actually works or just sounds good on a slide. What survives becomes a real product with **[Northern Blades](https://northernblades.tech/)**; what doesn't still teaches me something for the next build.
+A lot of this gets pressure-tested in 24-hour hackathons (15+ so far), where you find out pretty fast whether an idea actually works or just sounds good on a slide. What survives becomes a real scalable product; what doesn't still teaches me something for the next build.
 
 
 <br/>
