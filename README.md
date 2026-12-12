@@ -22,8 +22,6 @@
 
 <br/>
 
-## Who's behind the commits
-
 I'm **Sawant Chandra** — a second-year B.Tech IT student at **MAIT, New Delhi**, building **[Northern Blades](https://northernblades.tech/)**.
 
 I learn by building. I care about both sides of the loop: designing how a product should feel and wiring up the systems underneath. Some things here are shipped products, some are hackathon sprints that got out of hand, and some are weird weekend experiments — all of them taught me something new.
