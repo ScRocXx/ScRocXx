@@ -33,9 +33,9 @@ I learn by building. I care about both sides of the loop: designing how a produc
 ## How I build
 
 - **Design and engineering in one loop.** I don't hand off static mockups and walk away — I design the UX, write the models/APIs, and ship the frontend myself.
-- **Built end-to-end, frontend to infra.** Next.js & React interfaces, FastAPI backends, Supabase/PostgreSQL schemas, and AI automations wired cleanly together.
-- **Built for messy real-world inputs.** Whether it's a chaotic Indian intersection (`AI Traffic System`) or a chaotic WhatsApp forward (`HackFlow`), I like solving problems that aren't neat textbook prompts.
-- **Ship in the open, iterate fast.** 15+ hackathons, 3 wins, 10+ finalist finishes — pressure-testing ideas in 24–48 hours is still the fastest way I know to learn.
+- **End-to-end, frontend to infra.** Next.js & React interfaces, FastAPI backends, Supabase/PostgreSQL schemas, and AI automations wired cleanly together.
+- **Messy real-world inputs.** Whether it's a chaotic Indian intersection (`AI Traffic System`) or a chaotic WhatsApp forward (`HackFlow`), I like solving problems that aren't neat textbook prompts.
+
 
 <br/>
 
@@ -45,14 +45,14 @@ I learn by building. I care about both sides of the loop: designing how a produc
 | :--- | :--- | :--- |
 | **India Innovates 2026** | **Winner** | Urban Solutions track, Ministry Round at Bharat Mandapam |
 | **Zero Day Apocalypse 2026** | **1st Place** | Team Northern Blades |
-| **Vibe with Singularity Vibeathon 2026** | **2nd / 350+ teams** | Built with PinPointer |
+| **Vibe with Singularity Vibeathon 2026** | **2nd / 350+ teams** | Built PinPointer |
 
 <br/>
 
 ## Currently
 
 - Shipping full-stack web apps, AI automations, and product builds with **[Northern Blades](https://northernblades.tech/)**
-- Polishing **PinPointer** mobile builds and **Take1** desktop releases
+- Polishing other projects for desktop and mobile releases
 - Experimenting with interactive WebGL/canvas motion and fast developer tooling
 - Always down to collaborate on ambitious builds or a last-minute hackathon sprint
 
