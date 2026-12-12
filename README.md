@@ -152,15 +152,8 @@ Designed and built end-to-end.
 
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ScRocXx&layout=compact&bg_color=000000&title_color=e9e7e1&text_color=8b8a86&border_color=262626" alt="Top Languages" />
 
-<!--
-  Contribution Snake:
-  Once you push this repo to github.com/ScRocXx/ScRocXx and run the
-  "Generate contribution snake" workflow once from the Actions tab,
-  uncomment the line below to display your monochrome contribution snake:
-
 <br/>
 <img src="https://raw.githubusercontent.com/ScRocXx/ScRocXx/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
--->
 
 </div>
 
