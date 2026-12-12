@@ -20,7 +20,7 @@
 
 <br/>
 
-## Hi 👋, I'm Sawant Chandra
+## Hi 👋, I'm Sawant
 
 A second-year B.Tech IT student at **MAIT, New Delhi**, building **[Northern Blades](https://northernblades.tech/)**.
 
