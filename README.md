@@ -62,7 +62,7 @@ A lot of this gets pressure-tested in 24-hour hackathons (15+ so far), where you
 
 <div align="center">
 
-<img src="assets/stack.svg" width="100%" alt="Sawant Chandra — Tech Stack Marquee" />
+<img src="assets/stack-marquee.svg" width="100%" alt="Sawant Chandra — Tech Stack Marquee" />
 
 </div>
 

@@ -15,13 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate GitHub contribution snake
-        uses: Platane/snk@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ffffff&color_dots=#1c2128,#2d333b,#545d68,#8b949e,#cdd9e5
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#111111&color_dots=#ebedf0,#d0d7de,#8c959f,#57606a,#24292f
+          python-version: "3.12"
+
+      - name: Generate bounded contribution snake SVGs
+        run: python scripts/generate_snake.py --user "${{ github.repository_owner }}" --out-dir dist
 
       - name: Push snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
