@@ -1,0 +1,24 @@
+<svg width="900" height="84" viewBox="0 0 900 84" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="fclip">
+      <rect width="900" height="84" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="900" height="84" fill="#000000"/>
+    <rect x="1" y="1" width="898" height="82" rx="9" fill="none" stroke="#262626" stroke-width="1.2"/>
+
+    <!-- Subtle animated scan line -->
+    <line x1="0" y1="2" x2="180" y2="2" stroke="#e9e7e1" stroke-width="1.5" opacity="0.55">
+      <animate attributeName="x1" values="-180;900" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1080" dur="5.5s" repeatCount="indefinite"/>
+    </line>
+
+    <text x="450" y="38" text-anchor="middle" font-family="Impact,'Arial Narrow','Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#e9e7e1" letter-spacing="3">
+      STILL LEARNING / STILL SHIPPING
+    </text>
+    <text x="450" y="60" text-anchor="middle" font-family="'Courier New',monospace" font-size="12" fill="#8b8a86" letter-spacing="1.5">
+      IDEAS, GIGS, OR A HACKATHON TEAM ONE PERSON SHORT? SLIDE IN.
+    </text>
+  </g>
+</svg>
