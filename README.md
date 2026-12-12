@@ -30,9 +30,11 @@ I learn by building. I care about both sides of the loop: designing how a produc
 
 ## How I build
 
-- **Design and engineering in one loop.** I don't hand off static mockups and walk away — I design the UX, write the models/APIs, and ship the frontend myself.
-- **End-to-end, frontend to infra.** Next.js & React interfaces, FastAPI backends, Supabase/PostgreSQL schemas, and AI automations wired cleanly together.
-- **Messy real-world inputs.** Whether it's a chaotic Indian intersection (`AI Traffic System`) or a chaotic WhatsApp forward (`HackFlow`), I like solving problems that aren't neat textbook prompts.
+Most of my projects start because something annoyed me enough to fix it. I kept messing up lines while recording demos, so I built a recorder where saying *"cut"* edits out the bad take live. I couldn't find one screenshot buried in a messy phone gallery, so we built an offline search app for it. Hackathon deadlines kept getting lost in WhatsApp forwards, so I built a parser that turns a pasted link into a shared team timeline.
+
+I don't separate "designing" from "coding" — I care about how a thing feels in the hand just as much as the backend, database, or AI automation running behind it. If a page feels sluggish on mobile, I'll strip out heavy libraries, self-host the assets, or rewrite the bottleneck from scratch until it doesn't.
+
+A lot of this gets pressure-tested in 24-hour hackathons (15+ so far), where you find out pretty fast whether an idea actually works or just sounds good on a slide. What survives becomes a real product with **[Northern Blades](https://northernblades.tech/)**; what doesn't still teaches me something for the next build.
 
 
 <br/>
@@ -43,7 +45,7 @@ I learn by building. I care about both sides of the loop: designing how a produc
 | :--- | :--- | :--- |
 | **India Innovates 2026** | **Winner** | Urban Solutions track, Ministry Round at Bharat Mandapam |
 | **Zero Day Apocalypse 2026** | **1st Place** | Team Northern Blades |
-| **Vibe with Singularity Vibeathon 2026** | **2nd / 350+ teams** | Built PinPointer |
+| **Vibe with Singularity Vibeathon 2026** | **1st Runner-Up** | 2nd of 350+ teams · Built PinPointer |
 
 <br/>
 
@@ -60,13 +62,7 @@ I learn by building. I care about both sides of the loop: designing how a produc
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,react,nextjs,tailwind,electron,fastapi,postgres,sqlite,supabase&perline=12&theme=dark" alt="Languages and Frameworks" />
-</a>
-<br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=opencv,git,githubactions,vscode,androidstudio,vite,jest,vercel,cloudflare&perline=12&theme=dark" alt="AI and Tooling" />
-</a>
+<img src="assets/stack.svg" width="100%" alt="Sawant Chandra Tech Stack" />
 
 </div>
 
@@ -84,7 +80,11 @@ I learn by building. I care about both sides of the loop: designing how a produc
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ScRocXx&layout=compact&bg_color=000000&title_color=e9e7e1&text_color=8b8a86&border_color=262626" alt="Top Languages" />
 
 <br/>
-<img src="https://raw.githubusercontent.com/ScRocXx/ScRocXx/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ScRocXx/ScRocXx/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ScRocXx/ScRocXx/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/ScRocXx/ScRocXx/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 
