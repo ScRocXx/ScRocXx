@@ -89,9 +89,9 @@
 
     <!-- Bottom terminal line with blinking cursor -->
     <text x="46" y="232" font-family="'Courier New',monospace" font-size="13" fill="#8b8a86">
-      &gt; project designer &amp; builder · building northern blades · b.tech it @ mait
+      &gt; project designer &amp; builder · building northern blades
     </text>
-    <rect x="630" y="221" width="7" height="13" fill="#e9e7e1">
+    <rect x="482" y="221" width="7" height="13" fill="#e9e7e1">
       <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
     </rect>
   </g>
