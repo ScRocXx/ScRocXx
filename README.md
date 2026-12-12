@@ -2,12 +2,12 @@
 
 <!-- Self-hosted animated SMIL SVG header (no third-party uptime dependency) -->
 <a href="https://scrocxx.github.io/portfolio/">
-  <img src="assets/header.svg" width="100%" alt="Sawant Chandra — Software Designer & Builder" />
+  <img src="assets/header.svg" width="100%" alt="Sawant Chandra — Project Designer & Builder" />
 </a>
 
 <!-- Animated typing tagline -->
 <a href="https://scrocxx.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=E9E7E1&center=true&vCenter=true&width=740&height=40&lines=Second-year+B.Tech+IT+student+%40+MAIT%2C+New+Delhi;Designing+%26+shipping+software+%E2%80%94+CEO+%40+Northern+Blades;3%C3%97+Hackathon+Winner+%C2%B7+10%2B+Finalist+Finishes;On-device+AI%2C+computer+vision%2C+real-time+%26+full-stack+systems" alt="Sawant Chandra typing bio" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=E9E7E1&center=true&vCenter=true&width=740&height=40&lines=Second-year+B.Tech+IT+student+%40+MAIT%2C+New+Delhi;Designing+%26+shipping+software+%E2%80%94+building+Northern+Blades;3%C3%97+Hackathon+Winner+%C2%B7+10%2B+Finalist+Finishes;On-device+AI%2C+computer+vision%2C+real-time+%26+full-stack+systems" alt="Sawant Chandra typing bio" />
 </a>
 
 <br/>
@@ -28,7 +28,7 @@
 
 ## Who's behind the commits
 
-I'm **Sawant Chandra** — a second-year B.Tech IT student at **MAIT, New Delhi**, and CEO at **[Northern Blades](https://northernblades.tech/)**.
+I'm **Sawant Chandra** — a second-year B.Tech IT student at **MAIT, New Delhi**, building **[Northern Blades](https://northernblades.tech/)**.
 
 I learn by building. I care about both sides of the loop: designing how a product should feel and wiring up the systems underneath. Some things here are shipped products, some are hackathon sprints that got out of hand, and some are weird weekend experiments — all of them taught me something new.
 
