@@ -1,117 +1,42 @@
-<svg width="900" height="250" viewBox="0 0 900 250" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="110" viewBox="0 0 900 110" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <clipPath id="sclip">
-      <rect width="900" height="250" rx="12"/>
+    <clipPath id="bclip">
+      <rect width="900" height="110" rx="8"/>
     </clipPath>
-    <radialGradient id="sglow" cx="81%" cy="50%" r="36%">
-      <stop offset="0%" stop-color="#e9e7e1" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="edgeFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="1"/>
+      <stop offset="7%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="93%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="1"/>
+    </linearGradient>
   </defs>
 
-  <g clip-path="url(#sclip)">
-    <rect width="900" height="250" fill="#000000"/>
-    <rect width="900" height="250" fill="url(#sglow)"/>
-    <rect x="1.5" y="1.5" width="897" height="247" rx="11" fill="none" stroke="#262626" stroke-width="1.5"/>
+  <g clip-path="url(#bclip)">
+    <rect width="900" height="110" fill="#000000"/>
 
-    <!-- Header bar inside card -->
-    <text x="34" y="34" font-family="'Courier New',monospace" font-size="11" font-weight="700" fill="#8b8a86" letter-spacing="2.2">
-      STACK // TOOLS I REACH FOR
-    </text>
-    <line x1="34" y1="46" x2="548" y2="46" stroke="#262626" stroke-width="1"/>
+    <!-- Top & bottom editorial hairlines (mirrors portfolio .bridge) -->
+    <line x1="0" y1="1" x2="900" y2="1" stroke="#262626" stroke-width="1.5"/>
+    <line x1="0" y1="109" x2="900" y2="109" stroke="#262626" stroke-width="1.5"/>
 
-    <!-- Row 1: Languages -->
-    <text x="34" y="76" font-family="'Courier New',monospace" font-size="10.5" fill="#8b8a86" letter-spacing="1.2">LANGUAGES</text>
-    <g transform="translate(178,59)" font-family="'Segoe UI',Arial,sans-serif" font-size="11.5" font-weight="600">
-      <rect x="0" y="0" width="82" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="41" y="16" text-anchor="middle" fill="#e9e7e1">TypeScript</text>
-      <rect x="89" y="0" width="62" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="120" y="16" text-anchor="middle" fill="#e9e7e1">Python</text>
-      <rect x="158" y="0" width="82" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="199" y="16" text-anchor="middle" fill="#e9e7e1">JavaScript</text>
-      <rect x="247" y="0" width="46" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="270" y="16" text-anchor="middle" fill="#e9e7e1">C++</text>
-    </g>
-
-    <!-- Row 2: Web & Mobile -->
-    <text x="34" y="114" font-family="'Courier New',monospace" font-size="10.5" fill="#8b8a86" letter-spacing="1.2">WEB &amp; MOBILE</text>
-    <g transform="translate(178,97)" font-family="'Segoe UI',Arial,sans-serif" font-size="11.5" font-weight="600">
-      <rect x="0" y="0" width="66" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="33" y="16" text-anchor="middle" fill="#e9e7e1">Next.js</text>
-      <rect x="73" y="0" width="56" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="101" y="16" text-anchor="middle" fill="#e9e7e1">React</text>
-      <rect x="136" y="0" width="94" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="183" y="16" text-anchor="middle" fill="#e9e7e1">React Native</text>
-      <rect x="237" y="0" width="68" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="271" y="16" text-anchor="middle" fill="#e9e7e1">Tailwind</text>
-      <rect x="312" y="0" width="66" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="345" y="16" text-anchor="middle" fill="#e9e7e1">Electron</text>
-    </g>
-
-    <!-- Row 3: Backend & Data -->
-    <text x="34" y="152" font-family="'Courier New',monospace" font-size="10.5" fill="#8b8a86" letter-spacing="1.2">BACKEND &amp; DATA</text>
-    <g transform="translate(178,135)" font-family="'Segoe UI',Arial,sans-serif" font-size="11.5" font-weight="600">
-      <rect x="0" y="0" width="64" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="32" y="16" text-anchor="middle" fill="#e9e7e1">FastAPI</text>
-      <rect x="71" y="0" width="76" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="109" y="16" text-anchor="middle" fill="#e9e7e1">REST / WS</text>
-      <rect x="154" y="0" width="84" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="196" y="16" text-anchor="middle" fill="#e9e7e1">PostgreSQL</text>
-      <rect x="245" y="0" width="76" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="283" y="16" text-anchor="middle" fill="#e9e7e1">Supabase</text>
-      <rect x="328" y="0" width="58" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="357" y="16" text-anchor="middle" fill="#e9e7e1">SQLite</text>
-    </g>
-
-    <!-- Row 4: AI & Automation -->
-    <text x="34" y="190" font-family="'Courier New',monospace" font-size="10.5" fill="#8b8a86" letter-spacing="1.2">AI &amp; AUTOMATION</text>
-    <g transform="translate(178,173)" font-family="'Segoe UI',Arial,sans-serif" font-size="11.5" font-weight="600">
-      <rect x="0" y="0" width="110" height="24" rx="12" fill="#e9e7e1"/><text x="55" y="16" text-anchor="middle" fill="#000000">AI Automations</text>
-      <rect x="117" y="0" width="84" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="159" y="16" text-anchor="middle" fill="#e9e7e1">LLM Agents</text>
-      <rect x="208" y="0" width="76" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="246" y="16" text-anchor="middle" fill="#e9e7e1">YOLO / CV</text>
-      <rect x="291" y="0" width="80" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="331" y="16" text-anchor="middle" fill="#e9e7e1">OCR / Audio</text>
-    </g>
-
-    <!-- Row 5: Ship & Infra -->
-    <text x="34" y="228" font-family="'Courier New',monospace" font-size="10.5" fill="#8b8a86" letter-spacing="1.2">SHIP &amp; TOOLING</text>
-    <g transform="translate(178,211)" font-family="'Segoe UI',Arial,sans-serif" font-size="11.5" font-weight="600">
-      <rect x="0" y="0" width="44" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="22" y="16" text-anchor="middle" fill="#e9e7e1">Git</text>
-      <rect x="51" y="0" width="72" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="87" y="16" text-anchor="middle" fill="#e9e7e1">Actions</text>
-      <rect x="130" y="0" width="60" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="160" y="16" text-anchor="middle" fill="#e9e7e1">Vercel</text>
-      <rect x="197" y="0" width="84" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="239" y="16" text-anchor="middle" fill="#e9e7e1">Cloudflare</text>
-      <rect x="288" y="0" width="54" height="24" rx="12" fill="#121212" stroke="#2e2e2c"/><text x="315" y="16" text-anchor="middle" fill="#e9e7e1">MQTT</text>
-    </g>
-
-    <!-- Vertical divider -->
-    <line x1="575" y1="26" x2="575" y2="224" stroke="#262626" stroke-width="1"/>
-
-    <!-- Right side: Animated Skill Orbit (inspired by portfolio 3D word ring) -->
-    <g transform="translate(736,125)">
-      <!-- Rings -->
-      <circle r="92" fill="none" stroke="#262626" stroke-width="1"/>
-      <circle r="92" fill="none" stroke="#8b8a86" stroke-width="0.9" stroke-dasharray="4 10" opacity="0.55">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="58" fill="none" stroke="#e9e7e1" stroke-width="0.8" stroke-dasharray="14 8 3 8" opacity="0.5">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
-      </circle>
-
-      <!-- Rotating outer nodes -->
+    <!-- Row 1: Solid heavy display moving left -->
+    <g font-family="Impact,'Arial Narrow','Segoe UI',sans-serif" font-size="31" font-weight="900" letter-spacing="2" fill="#e9e7e1">
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
-        <circle cx="92" cy="0" r="2.8" fill="#e9e7e1"/>
-        <circle cx="-92" cy="0" r="2.2" fill="#8b8a86"/>
-        <circle cx="0" cy="92" r="2.2" fill="#8b8a86"/>
-        <circle cx="0" cy="-92" r="2.8" fill="#e9e7e1"/>
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="-1160,0" dur="22s" repeatCount="indefinite"/>
+        <text x="0" y="47" textLength="1120" lengthAdjust="spacing">TYPESCRIPT  /  NEXT.JS  /  PYTHON  /  FASTAPI  /  SUPABASE  /  POSTGRESQL  /</text>
+        <text x="1160" y="47" textLength="1120" lengthAdjust="spacing">TYPESCRIPT  /  NEXT.JS  /  PYTHON  /  FASTAPI  /  SUPABASE  /  POSTGRESQL  /</text>
       </g>
-
-      <!-- Rotating inner nodes -->
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="16s" repeatCount="indefinite"/>
-        <circle cx="58" cy="0" r="2.2" fill="#e9e7e1"/>
-        <circle cx="-41" cy="41" r="1.8" fill="#8b8a86"/>
-      </g>
-
-      <!-- Static readable labels arranged cleanly around orbit -->
-      <text x="0" y="-102" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" font-weight="700" fill="#e9e7e1">NEXT.JS</text>
-      <text x="108" y="4" text-anchor="start" font-family="'Courier New',monospace" font-size="10" font-weight="700" fill="#8b8a86">FASTAPI</text>
-      <text x="0" y="111" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" font-weight="700" fill="#e9e7e1">TYPESCRIPT</text>
-      <text x="-106" y="4" text-anchor="end" font-family="'Courier New',monospace" font-size="10" font-weight="700" fill="#8b8a86">PYTHON</text>
-
-      <!-- Pulsing center readout -->
-      <circle r="24" fill="#0d0d0d" stroke="#2e2e2c" stroke-width="1"/>
-      <text x="0" y="-2" text-anchor="middle" font-family="Impact,'Arial Narrow',sans-serif" font-size="14" fill="#e9e7e1" letter-spacing="1">FULL</text>
-      <text x="0" y="12" text-anchor="middle" font-family="'Courier New',monospace" font-size="9" fill="#8b8a86" letter-spacing="1.5">STACK</text>
-      <circle r="24" fill="none" stroke="#e9e7e1" stroke-width="0.8">
-        <animate attributeName="r" values="24;34;24" dur="3.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.6;0;0.6" dur="3.4s" repeatCount="indefinite"/>
-      </circle>
     </g>
+
+    <!-- Row 2: Hollow outlined display moving right -->
+    <g font-family="Impact,'Arial Narrow','Segoe UI',sans-serif" font-size="29" font-weight="900" letter-spacing="2" fill="none" stroke="#e9e7e1" stroke-width="1" opacity="0.72">
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="-1260,0" to="0,0" dur="26s" repeatCount="indefinite"/>
+        <text x="0" y="89" textLength="1220" lengthAdjust="spacing">FULL-STACK WEB APPS  ·  AI AUTOMATIONS  ·  REACT NATIVE  ·  ELECTRON  ·  CLOUDFLARE  ·</text>
+        <text x="1260" y="89" textLength="1220" lengthAdjust="spacing">FULL-STACK WEB APPS  ·  AI AUTOMATIONS  ·  REACT NATIVE  ·  ELECTRON  ·  CLOUDFLARE  ·</text>
+      </g>
+    </g>
+
+    <!-- Soft side fade masks -->
+    <rect width="900" height="110" fill="url(#edgeFade)"/>
   </g>
 </svg>

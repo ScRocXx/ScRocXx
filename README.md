@@ -62,9 +62,18 @@ A lot of this gets pressure-tested in 24-hour hackathons (15+ so far), where you
 
 <div align="center">
 
-<img src="assets/stack.svg" width="100%" alt="Sawant Chandra Tech Stack" />
+<img src="assets/stack.svg" width="100%" alt="Sawant Chandra — Tech Stack Marquee" />
 
 </div>
+
+<br/>
+
+| Layer | Tools |
+| :--- | :--- |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=e9e7e1) ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=e9e7e1) ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=e9e7e1) ![C++](https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=e9e7e1) |
+| **Web & Mobile** | ![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=e9e7e1) ![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=e9e7e1) ![React Native](https://img.shields.io/badge/React_Native-111111?style=for-the-badge&logo=react&logoColor=e9e7e1) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=e9e7e1) ![Electron](https://img.shields.io/badge/Electron-111111?style=for-the-badge&logo=electron&logoColor=e9e7e1) |
+| **Backend, Data & AI** | ![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=e9e7e1) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=e9e7e1) ![Supabase](https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=e9e7e1) ![SQLite](https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=e9e7e1) ![OpenCV](https://img.shields.io/badge/OpenCV-111111?style=for-the-badge&logo=opencv&logoColor=e9e7e1) ![YOLO](https://img.shields.io/badge/YOLO-111111?style=for-the-badge&logo=yolo&logoColor=e9e7e1) |
+| **Ship & Infra** | ![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=e9e7e1) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=githubactions&logoColor=e9e7e1) ![Vercel](https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=e9e7e1) ![Cloudflare](https://img.shields.io/badge/Cloudflare-111111?style=for-the-badge&logo=cloudflare&logoColor=e9e7e1) ![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=e9e7e1) |
 
 <br/>
 
@@ -72,8 +81,8 @@ A lot of this gets pressure-tested in 24-hour hackathons (15+ so far), where you
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ScRocXx&show_icons=true&bg_color=000000&title_color=e9e7e1&text_color=8b8a86&icon_color=e9e7e1&border_color=262626" alt="GitHub Stats" />
-<img height="170" src="https://streak-stats.demolab.com/?user=ScRocXx&background=000000&border=262626&ring=e9e7e1&fire=e9e7e1&currStreakLabel=e9e7e1&sideLabels=8b8a86&currStreakNum=e9e7e1&sideNums=e9e7e1&dates=8b8a86" alt="GitHub Streak" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=ScRocXx&show_icons=true&bg_color=000000&title_color=e9e7e1&text_color=8b8a86&icon_color=e9e7e1&border_color=262626" alt="GitHub Stats" />
+<img height="150" src="https://streak-stats.demolab.com/?user=ScRocXx&background=000000&border=262626&ring=e9e7e1&fire=e9e7e1&currStreakLabel=e9e7e1&sideLabels=8b8a86&currStreakNum=e9e7e1&sideNums=e9e7e1&dates=8b8a86" alt="GitHub Streak" />
 
 <br/>
 
