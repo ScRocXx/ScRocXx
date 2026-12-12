@@ -75,7 +75,7 @@
         <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
       </circle>
       <text x="18" y="0" font-family="'Courier New',monospace" font-size="11.5" font-weight="600" fill="#8b8a86" letter-spacing="2">
-        OPEN TO FREELANCE &amp; INTERNSHIPS · NEW DELHI
+        B.TECH IT @ MAIT · NEW DELHI
       </text>
     </g>
 

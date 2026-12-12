@@ -7,7 +7,7 @@
 
 <!-- Animated typing tagline -->
 <a href="https://scrocxx.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=E9E7E1&center=true&vCenter=true&width=740&height=40&lines=Second-year+B.Tech+IT+student+%40+MAIT%2C+New+Delhi;Designing+%26+shipping+software+%E2%80%94+building+Northern+Blades;3%C3%97+Hackathon+Winner+%C2%B7+10%2B+Finalist+Finishes;On-device+AI%2C+computer+vision%2C+real-time+%26+full-stack+systems" alt="Sawant Chandra typing bio" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=E9E7E1&center=true&vCenter=true&width=740&height=40&lines=Second-year+B.Tech+IT+student+%40+MAIT%2C+New+Delhi;Designing+%26+shipping+software+%E2%80%94+building+Northern+Blades;3%C3%97+Hackathon+Winner+%C2%B7+10%2B+Finalist+Finishes;Full-stack+web+apps%2C+AI+automations+%26+product+builds" alt="Sawant Chandra typing bio" />
 </a>
 
 <br/>
@@ -17,10 +17,6 @@
 <a href="https://www.linkedin.com/in/sawant-chandra/"><img src="https://img.shields.io/badge/LinkedIn-Sawant_Chandra-000000?style=for-the-badge&labelColor=121212" alt="LinkedIn" /></a>
 <a href="mailto:sawantchandra2410@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-000000?style=for-the-badge&logo=gmail&logoColor=e9e7e1&labelColor=121212" alt="Email" /></a>
 <a href="https://scrocxx.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-000000?style=for-the-badge&logo=readthedocs&logoColor=e9e7e1&labelColor=121212" alt="Resume" /></a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ScRocXx&color=121212&style=flat-square&label=VIEWS" alt="Profile Views" />
 
 </div>
 
@@ -100,7 +96,7 @@ Designed and built end-to-end.
 ## How I build
 
 - **Design and engineering in one loop.** I don't hand off static mockups and walk away — I design the UX, write the models/APIs, and ship the frontend myself.
-- **Local-first when privacy matters.** Take1 runs voice editing locally via WebCodecs + Transformers.js; PinPointer runs OCR, Whisper, and vector search completely offline on your phone.
+- **Built end-to-end, frontend to infra.** Next.js & React interfaces, FastAPI backends, Supabase/PostgreSQL schemas, and AI automations wired cleanly together.
 - **Built for messy real-world inputs.** Whether it's a chaotic Indian intersection (`AI Traffic System`) or a chaotic WhatsApp forward (`HackFlow`), I like solving problems that aren't neat textbook prompts.
 - **Ship in the open, iterate fast.** 15+ hackathons, 3 wins, 10+ finalist finishes — pressure-testing ideas in 24–48 hours is still the fastest way I know to learn.
 
@@ -118,10 +114,10 @@ Designed and built end-to-end.
 
 ## Currently
 
-- Building products and shipping experiments with **[Northern Blades](https://northernblades.tech/)**
-- Testing **PinPointer** offline search & OCR on real phones
-- Exploring real-time CV, WebCodecs, and interactive WebGL/canvas motion
-- **Open to freelance and internships** — if your team is building something ambitious (or one person short for a hackathon), slide in
+- Shipping full-stack web apps, AI automations, and product builds with **[Northern Blades](https://northernblades.tech/)**
+- Polishing **PinPointer** mobile builds and **Take1** desktop releases
+- Experimenting with interactive WebGL/canvas motion and fast developer tooling
+- Always down to collaborate on ambitious builds or a last-minute hackathon sprint
 
 <br/>
 
