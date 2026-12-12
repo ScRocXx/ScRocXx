@@ -12,8 +12,6 @@
 
 <br/>
 
-<a href="https://scrocxx.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-scrocxx.github.io-e9e7e1?style=for-the-badge&logo=googlechrome&logoColor=e9e7e1&labelColor=121212" alt="Portfolio" /></a>
-<a href="https://northernblades.tech/"><img src="https://img.shields.io/badge/Northern_Blades-northernblades.tech-000000?style=for-the-badge&logo=vercel&logoColor=e9e7e1&labelColor=121212" alt="Northern Blades" /></a>
 <a href="https://www.linkedin.com/in/sawant-chandra/"><img src="https://img.shields.io/badge/LinkedIn-Sawant_Chandra-000000?style=for-the-badge&labelColor=121212" alt="LinkedIn" /></a>
 <a href="mailto:sawantchandra2410@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-000000?style=for-the-badge&logo=gmail&logoColor=e9e7e1&labelColor=121212" alt="Email" /></a>
 <a href="https://scrocxx.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-000000?style=for-the-badge&logo=readthedocs&logoColor=e9e7e1&labelColor=121212" alt="Resume" /></a>
@@ -22,7 +20,9 @@
 
 <br/>
 
-I'm **Sawant Chandra** — a second-year B.Tech IT student at **MAIT, New Delhi**, building **[Northern Blades](https://northernblades.tech/)**.
+## Hi 👋, I'm Sawant Chandra
+
+A second-year B.Tech IT student at **MAIT, New Delhi**, building **[Northern Blades](https://northernblades.tech/)**.
 
 I learn by building. I care about both sides of the loop: designing how a product should feel and wiring up the systems underneath. Some things here are shipped products, some are hackathon sprints that got out of hand, and some are weird weekend experiments — all of them taught me something new.
 
