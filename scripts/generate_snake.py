@@ -206,14 +206,14 @@ def main() -> None:
 
     palettes = {
         "github-contribution-grid-snake-dark.svg": {
-            "levels": ["#161b22", "#2d333b", "#545d68", "#8b949e", "#cdd9e5"],
-            "border": "#0d1117",
-            "snake": ["#ffffff", "#e9e7e1", "#c5c3bc", "#9c9a94", "#706f6b"],
+            "levels": ["#161615", "#2a2927", "#454440", "#66655f", "#8b8a86"],
+            "border": "#0a0a0a",
+            "snake": ["#ffffff", "#e9e7e1", "#cfcdc6", "#a8a7a2", "#7a7974"],
         },
         "github-contribution-grid-snake.svg": {
-            "levels": ["#ebedf0", "#d0d7de", "#8c959f", "#57606a", "#24292f"],
+            "levels": ["#ebedf0", "#d4d8dd", "#b8bfc7", "#949ca6", "#727a84"],
             "border": "#ffffff",
-            "snake": ["#000000", "#222222", "#444444", "#666666", "#888888"],
+            "snake": ["#000000", "#1a1a1a", "#333333", "#4d4d4d", "#666666"],
         },
     }
 
