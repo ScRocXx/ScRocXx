@@ -26,6 +26,11 @@ jobs:
       - name: Generate bounded contribution snake SVGs
         run: python scripts/generate_snake.py --user "${{ github.repository_owner }}" --out-dir dist
 
+      - name: Generate live public GitHub stats SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_stats.py --user "${{ github.repository_owner }}" --out-dir dist
+
       - name: Push snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:

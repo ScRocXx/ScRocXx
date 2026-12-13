@@ -81,12 +81,7 @@ A lot of this gets pressure-tested in 24-hour hackathons (15+ so far), where you
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=ScRocXx&show_icons=true&bg_color=000000&title_color=e9e7e1&text_color=8b8a86&icon_color=e9e7e1&border_color=262626" alt="GitHub Stats" />
-<img height="150" src="https://streak-stats.demolab.com/?user=ScRocXx&background=000000&border=262626&ring=e9e7e1&fire=e9e7e1&currStreakLabel=e9e7e1&sideLabels=8b8a86&currStreakNum=e9e7e1&sideNums=e9e7e1&dates=8b8a86" alt="GitHub Streak" />
-
-<br/>
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ScRocXx&layout=compact&bg_color=000000&title_color=e9e7e1&text_color=8b8a86&border_color=262626" alt="Top Languages" />
+<img src="https://raw.githubusercontent.com/ScRocXx/ScRocXx/output/github-stats.svg" width="100%" alt="Public GitHub Telemetry" />
 
 <br/>
 <picture>
