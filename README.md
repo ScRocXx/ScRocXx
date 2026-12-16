@@ -22,7 +22,7 @@
 
 ## Hi 👋, I'm Sawant
 
-A second-year B.Tech IT student at **MAIT, New Delhi**, building **[Northern Blades](https://northernblades.tech/)**.
+A second-year B.Tech IT student at **MAIT, New Delhi**.
 
 I learn by building. I care about both sides of the loop: designing how a product should feel and wiring up the systems underneath. Some things here are shipped products, some are hackathon sprints that got out of hand, and some are weird weekend experiments — all of them taught me something new.
 
@@ -36,16 +36,6 @@ I don't separate "designing" from "coding" — I care about how a thing feels in
 
 A lot of this gets pressure-tested in 24-hour hackathons (15+ so far), where you find out pretty fast whether an idea actually works or just sounds good on a slide. What survives becomes a real scalable product; what doesn't still teaches me something for the next build.
 
-
-<br/>
-
-## Wins along the way
-
-| Event | Result | Note |
-| :--- | :--- | :--- |
-| **India Innovates 2026** | **Winner** | Urban Solutions track, Ministry Round at Bharat Mandapam |
-| **Zero Day Apocalypse 2026** | **1st Place** | Team Northern Blades |
-| **Vibe with Singularity Vibeathon 2026** | **1st Runner-Up** | 2nd of 350+ teams · Built PinPointer |
 
 <br/>
 
